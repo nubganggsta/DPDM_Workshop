@@ -1,0 +1,309 @@
+District,Month,Crimes
+Barking and Dagenham,09/2026,1
+Bedford,06/2026,1
+Bedford,2026-07,1
+Bedford,Aug-26,2
+Blackpool,Sep-26,1
+Boston,04/2026,2
+Boston,2569-05,4
+"Bournemouth, Christchurch and Poole",2026-06,1
+"Bournemouth, Christchurch and Poole",2026-08,3
+Braintree,May-26,3
+Breckland,2569-04,1
+Brent,2569-05,1
+Brent,2026-07,1
+Brent,2026-08,1
+Broadland,2026-04,1
+Bromley,2026-09,1
+Buckinghamshire,Apr-26,2
+Bury,2569-04,1
+Cambridge,04/2026,1329
+Cambridge,2026-05,1476
+Cambridge,2569-06,1598
+Cambridge,2026-07,1574
+Cambridge,2569-08,1687
+Cambridge,2026-09,1676
+Cardiff,2026-06,1
+Central Bedfordshire,2569-07,1
+Central Bedfordshire,2026-08,1
+Charnwood,Jun-26,1
+Chelmsford,09/2026,2
+Cherwell,2026-09,1
+Chichester,2026-05,1
+Chichester,2026-08,1
+Chorley,2026-09,1
+City of London,04/2026,1
+Colchester,2026-05,2
+Crawley,2026-04,21
+Crawley,2026-05,8
+Crawley,2026-06,13
+Crawley,2026-07,20
+Crawley,2026-08,7
+Crawley,2026-09,5
+Croydon,2569-04,4
+Croydon,2026-05,2
+Croydon,2026-06,5
+Croydon,2569-07,5
+Croydon,2026-08,2
+Croydon,2026-09,2
+Derby,Jul-26,1
+Derby,08/2026,1
+Derbyshire Dales,2569-04,1
+East Cambridgeshire,Apr-26,433
+East Cambridgeshire,2026-05,456
+East Cambridgeshire,06/2026,508
+East Cambridgeshire,2026-07,514
+East Cambridgeshire,2569-08,551
+East Cambridgeshire,2026-09,496
+East Hampshire,2026-05,1
+East Hampshire,2569-06,2
+East Hampshire,Aug-26,1
+East Hampshire,2026-09,2
+East Lindsey,2026-08,1
+East Riding of Yorkshire,2026-07,1
+East Suffolk,2569-06,1
+Elmbridge,2026-04,698
+Elmbridge,2569-05,788
+Elmbridge,2026-06,771
+Elmbridge,2026-07,770
+Elmbridge,2026-08,735
+Elmbridge,2026-09,707
+Enfield,2026-09,1
+Epsom and Ewell,Apr-26,607
+Epsom and Ewell,2026-05,571
+Epsom and Ewell,2026-06,710
+Epsom and Ewell,Jul-26,644
+Epsom and Ewell,2026-08,619
+Epsom and Ewell,2569-09,582
+Fenland,Apr-26,754
+Fenland,May-26,812
+Fenland,2026-06,844
+Fenland,2026-07,784
+Fenland,08/2026,874
+Fenland,Sep-26,760
+Fylde,2026-09,1
+Great Yarmouth,05/2026,2
+Great Yarmouth,2026-09,1
+Guildford,2026-04,1017
+Guildford,2026-05,1078
+Guildford,2026-06,1073
+Guildford,2026-07,1162
+Guildford,2026-08,1045
+Guildford,2026-09,918
+Hackney,Jul-26,1
+Hambleton,09/2026,1
+Harborough,07/2026,1
+Haringey,2026-05,1
+Hart,04/2026,2
+Hart,May-26,2
+Hart,2026-06,5
+Hart,07/2026,4
+Hart,2026-08,4
+Hart,Sep-26,3
+Hastings,2026-06,1
+Hastings,07/2026,1
+Hillingdon,2569-09,1
+Hinckley and Bosworth,2026-04,1
+Horsham,2026-05,4
+Horsham,2026-06,2
+Horsham,2026-09,3
+Hounslow,2026-05,2
+Huntingdonshire,2026-04,1020
+Huntingdonshire,2026-05,1172
+Huntingdonshire,2026-06,1221
+Huntingdonshire,Jul-26,1174
+Huntingdonshire,08/2026,1148
+Huntingdonshire,09/2026,1099
+King's Lynn and West Norfolk,04/2026,10
+King's Lynn and West Norfolk,2026-05,5
+King's Lynn and West Norfolk,2569-06,5
+King's Lynn and West Norfolk,2026-07,10
+King's Lynn and West Norfolk,Aug-26,6
+King's Lynn and West Norfolk,2026-09,10
+Kingston upon Thames,2026-04,1
+Kingston upon Thames,05/2026,4
+Kingston upon Thames,2026-06,1
+Kingston upon Thames,07/2026,1
+Kingston upon Thames,2026-08,4
+Kingston upon Thames,2026-09,4
+Lambeth,2026-07,3
+Lancaster,Apr-26,1
+Lewes,2026-07,1
+Lewisham,Aug-26,1
+Lincoln,2026-09,1
+Luton,May-26,1
+Luton,2569-07,1
+Manchester,2569-09,1
+Mansfield,2026-04,1
+Mansfield,05/2026,1
+Mansfield,2569-06,1
+Merton,Apr-26,1
+Merton,2026-05,1
+Merton,06/2026,1
+Mid Sussex,Apr-26,2
+Mid Sussex,2026-05,1
+Mid Sussex,2569-06,2
+Mid Sussex,07/2026,1
+Mid Sussex,2569-08,3
+Mid Sussex,2569-09,5
+Middlesbrough,2026-08,1
+Milton Keynes,2026-04,1
+Mole Valley,Apr-26,553
+Mole Valley,2026-05,568
+Mole Valley,2026-06,493
+Mole Valley,2026-07,597
+Mole Valley,2026-08,507
+Mole Valley,09/2026,469
+Monmouthshire,2026-07,1
+New Forest,2026-07,1
+Newark and Sherwood,2026-05,1
+Newcastle upon Tyne,2569-07,1
+Newcastle upon Tyne,09/2026,1
+Newham,07/2026,1
+North East Lincolnshire,2569-05,1
+North Hertfordshire,2026-04,1
+North Hertfordshire,2026-06,1
+North Hertfordshire,2026-07,2
+North Hertfordshire,Aug-26,2
+North Northamptonshire,2026-04,1
+North Northamptonshire,2026-05,1
+North Northamptonshire,Jun-26,1
+North Northamptonshire,2026-07,1
+North Northamptonshire,2026-08,2
+North Northamptonshire,2026-09,1
+North Somerset,2026-07,1
+North Warwickshire,2569-07,1
+North Warwickshire,2026-09,1
+North West Leicestershire,2026-07,1
+Norwich,2569-08,1
+Norwich,2026-09,1
+Nottingham,2026-05,1
+Nottingham,Sep-26,2
+Peterborough,2026-04,2432
+Peterborough,2026-05,2447
+Peterborough,2026-06,2354
+Peterborough,2026-07,2672
+Peterborough,Aug-26,2719
+Peterborough,2569-09,2418
+Powys,2569-08,2
+Redbridge,2569-06,1
+Reigate and Banstead,04/2026,913
+Reigate and Banstead,2026-05,1023
+Reigate and Banstead,2026-06,949
+Reigate and Banstead,2026-07,1047
+Reigate and Banstead,2569-08,944
+Reigate and Banstead,2569-09,883
+Rugby,2026-09,1
+Runnymede,2026-04,721
+Runnymede,2026-05,724
+Runnymede,2026-06,704
+Runnymede,2026-07,747
+Runnymede,2026-08,713
+Runnymede,Sep-26,636
+Rushmoor,2569-06,1
+Rushmoor,2026-07,5
+Rushmoor,2026-08,1
+Rushmoor,2026-09,2
+Rutland,Apr-26,1
+Rutland,06/2026,1
+Rutland,07/2026,4
+Scarborough,Jul-26,1
+Sheffield,2026-06,1
+South Cambridgeshire,2026-04,840
+South Cambridgeshire,May-26,924
+South Cambridgeshire,2026-06,931
+South Cambridgeshire,Jul-26,957
+South Cambridgeshire,2026-08,915
+South Cambridgeshire,2026-09,927
+South Derbyshire,Jun-26,1
+South Derbyshire,2569-07,1
+South Gloucestershire,2026-04,1
+South Holland,2026-04,2
+South Holland,2026-05,5
+South Holland,06/2026,2
+South Holland,2569-07,3
+South Holland,2026-08,4
+South Holland,2569-09,2
+South Kesteven,2026-06,6
+South Kesteven,2026-07,5
+South Kesteven,2026-08,1
+South Kesteven,2026-09,4
+South Norfolk,2026-05,1
+South Norfolk,2026-06,1
+South Norfolk,2569-07,1
+Southampton,May-26,1
+Southampton,2026-06,2
+Southend-on-Sea,Aug-26,1
+Spelthorne,2026-04,758
+Spelthorne,2026-05,824
+Spelthorne,2026-06,814
+Spelthorne,07/2026,845
+Spelthorne,2026-08,842
+Spelthorne,2026-09,824
+Stafford,2026-09,1
+Stevenage,04/2026,1
+Stevenage,May-26,1
+Stockport,2026-08,1
+Surrey Heath,2026-04,403
+Surrey Heath,2026-05,515
+Surrey Heath,2026-06,555
+Surrey Heath,2026-07,577
+Surrey Heath,2026-08,604
+Surrey Heath,Sep-26,578
+Sutton,2026-04,4
+Sutton,2026-05,8
+Sutton,2569-06,8
+Sutton,2026-07,5
+Sutton,Aug-26,5
+Sutton,Sep-26,6
+Tandridge,Apr-26,516
+Tandridge,2026-05,627
+Tandridge,2026-06,550
+Tandridge,2026-07,544
+Tandridge,2026-08,549
+Tandridge,2569-09,510
+Telford and Wrekin,Jul-26,1
+Tendring,2026-08,1
+Test Valley,2026-08,1
+Three Rivers,08/2026,1
+Trafford,2026-09,1
+Uttlesford,2569-05,1
+Uttlesford,Aug-26,3
+Uttlesford,09/2026,2
+Wandsworth,Jun-26,1
+Wandsworth,2569-08,1
+Waverley,2026-04,467
+Waverley,05/2026,544
+Waverley,2026-06,501
+Waverley,2026-07,590
+Waverley,08/2026,569
+Waverley,09/2026,483
+Welwyn Hatfield,2026-05,1
+West Northamptonshire,04/2026,2
+West Northamptonshire,2026-06,4
+West Northamptonshire,2026-07,4
+West Northamptonshire,2026-08,3
+West Northamptonshire,2569-09,1
+West Suffolk,2026-04,1
+West Suffolk,2026-05,1
+West Suffolk,2026-06,5
+West Suffolk,2026-07,8
+West Suffolk,2026-08,6
+West Suffolk,2026-09,2
+Westminster,2026-05,1
+Westminster,2026-06,1
+Wiltshire,2026-06,1
+Windsor and Maidenhead,2026-04,4
+Windsor and Maidenhead,May-26,1
+Windsor and Maidenhead,Jun-26,3
+Windsor and Maidenhead,2026-07,7
+Windsor and Maidenhead,2026-08,2
+Windsor and Maidenhead,Sep-26,6
+Wirral,Aug-26,1
+Woking,2569-04,668
+Woking,2026-05,721
+Woking,2026-06,713
+Woking,Jul-26,715
+Woking,08/2026,655
+Woking,2569-09,621
+Wolverhampton,2026-06,1
