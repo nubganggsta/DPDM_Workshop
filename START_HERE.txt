@@ -1,0 +1,75 @@
+เวิร์กช็อปการเตรียมข้อมูล - เริ่มต้นที่นี่
+DATA PREPARATION WORKSHOP - START HERE
+========================================================================
+
+ในโฟลเดอร์นี้มีอะไรบ้าง
+
+  DPDM_Workshop_Notebook.ipynb   notebook ของเวิร์กช็อป รวม 14 หัวข้อ เริ่มที่ไฟล์นี้
+  data/                          ไฟล์ข้อมูล ไม่จำเป็นต้องเปิดเอง
+  dp.py                          ตัวโหลดข้อมูล ห้ามแก้ไข
+  GLOSSARY_TH.md                 อภิธานศัพท์เกี่ยวกับตำรวจของสหราชอาณาจักร
+  README.md                      รายละเอียดเพิ่มเติม
+  submit_answers.html            หน้าส่งคำตอบสำรอง ใช้เมื่อเปิดลิงก์ส่งคำตอบไม่ได้ (ดูหัวข้อ การส่งคำตอบ)
+
+
+วิธีเริ่มต้นบน GOOGLE COLAB
+
+  1. ใน Google Drive ให้คลิกขวาที่โฟลเดอร์นี้ (DPDM_Workshop)
+     เลือก จัดระเบียบ > เพิ่มทางลัด แล้ววางทางลัดไว้ใน ไดรฟ์ของฉัน
+     ใช้ชื่อ DPDM_Workshop ตามเดิม ไม่ต้องเปลี่ยนชื่อ
+  2. คลิกขวาที่ไฟล์ DPDM_Workshop_Notebook.ipynb
+     เลือก เปิดด้วย > Google Colaboratory
+  3. รันเซลล์โค้ดเซลล์แรก เมื่อ Colab ขออนุญาต ให้อนุญาตการเข้าถึง Google Drive
+     เซลล์นี้จะคัดลอกข้อมูลเข้าสู่เซสชัน Colab ของคุณ ใช้เวลาไม่ถึงหนึ่งนาที
+  4. เลือก ไฟล์ > บันทึกสำเนาในไดรฟ์ แล้วทำงานในสำเนาของคุณ เพื่อให้งานถูกบันทึกไว้
+
+  หากเซลล์แรกแจ้งว่าไม่พบโฟลเดอร์ DPDM_Workshop:
+     ตรวจว่าทางลัดอยู่ใน ไดรฟ์ของฉัน และชื่อขึ้นต้นด้วย DPDM_Workshop แล้วรันเซลล์แรกอีกครั้ง
+     ใช้ AI ใน Colab ช่วยตรวจได้ เช่น ถามว่าทำไมเซลล์แรกหาโฟลเดอร์ไม่พบ
+  หากเชื่อมต่อ Google Drive ไม่ได้เลย:
+     ขอไฟล์ workshop_participant.zip จากผู้สอน เซลล์แรกจะขอให้เลือกไฟล์ ให้เลือกไฟล์ zip นั้น
+
+
+การส่งคำตอบ
+
+  งานนี้ส่งเป็นรายบุคคล เมื่อทำครบทุกหัวข้อ:
+  1. เปิดหน้าส่งคำตอบด้วยเบราว์เซอร์ เช่น Chrome ที่
+        https://tohnperfect.github.io/dpdm-submit/
+     หากเปิดลิงก์ไม่ได้ ให้ดาวน์โหลดไฟล์ submit_answers.html จากโฟลเดอร์นี้ลงในคอมพิวเตอร์แล้วเปิดด้วยเบราว์เซอร์
+     (การดูตัวอย่างใน Google Drive ใช้ไม่ได้ ต้องดาวน์โหลดก่อน) ทั้งสองทางต้องเชื่อมต่ออินเทอร์เน็ต
+  2. ใส่รหัสส่งงานที่ผู้สอนแจ้ง แล้วกรอกชื่อ-นามสกุลและรหัสประจำตัวของคุณ
+  3. สำหรับแต่ละหัวข้อ กรอกตัวเลขสำคัญ วาง prompt ที่ใช้กับ AI และวางโค้ดที่ใช้หาคำตอบ
+     จึงควรเก็บ prompt และโค้ดของแต่ละหัวข้อไว้ให้ครบระหว่างทำงาน
+  4. กดส่ง จะเห็นคะแนนของแต่ละหัวข้อ ส่งได้จำกัดจำนวนครั้ง
+     ทุกครั้งที่กดส่ง ชื่อ รหัสประจำตัว คะแนน prompt และโค้ดของคุณจะถูกบันทึกให้ผู้สอนโดยอัตโนมัติ
+  5. เก็บไฟล์ส่งงานที่หน้านั้นสร้างให้ไว้เป็นหลักฐาน
+
+
+HOW TO START (English)
+
+  1. In Google Drive, right-click this folder (DPDM_Workshop), choose Organise > Add shortcut,
+     and put the shortcut in My Drive. Keep the name DPDM_Workshop.
+  2. Right-click DPDM_Workshop_Notebook.ipynb and choose Open with > Google Colaboratory.
+  3. Run the first code cell and allow access to Google Drive when asked.
+  4. Choose File > Save a copy in Drive and work in your copy.
+  If the first cell cannot find the folder, check that the shortcut is in My Drive and its name
+  starts with DPDM_Workshop, then run the cell again. Without Google Drive at all: ask your
+  facilitator for workshop_participant.zip; the first cell will ask for it.
+  On your own computer: unzip it, pip install pandas numpy scikit-learn scipy matplotlib jupyter,
+  and open workshop/DPDM_Workshop_Notebook.ipynb.
+
+  Submission is individual. Keep the prompts and the code of every topic: at the end, open
+  https://tohnperfect.github.io/dpdm-submit/ (or, if the link does not open, download
+  submit_answers.html from this folder and open it in a browser), enter the submission code from
+  your facilitator, your name and student ID, then your key figures, prompts and code. Every
+  submission is recorded for the facilitator automatically.
+
+
+เกี่ยวกับข้อมูล / ABOUT THE DATA
+
+  ข้อมูลอาชญากรรมจริงจาก data.police.uk ของหน่วยงานตำรวจสองแห่งในอังกฤษ ช่วงเมษายนถึงกันยายน 2026
+  มีการใส่ข้อผิดพลาดเพิ่มโดยเจตนาเพื่อการสอน ห้ามนำไฟล์เหล่านี้ไปใช้สรุปผลเกี่ยวกับอาชญากรรมจริง
+  Real street-level crime data from data.police.uk, modified for teaching. Do not use these files
+  to draw conclusions about real crime.
+
+  Contains public sector information licensed under the Open Government Licence v3.0.
